@@ -181,7 +181,6 @@ public class PlayerStateMachine : MonoBehaviour, IDamageable
         if (vfxEvent != null) vfxEvent.Raise(VFXType.Explosion, transform.position, Quaternion.identity);
         if (cameraShakeEvent != null) cameraShakeEvent.Raise(0.5f, Vector3.down);
         // log shockwave hit and alert counts
-        Debug.Log($"Shockwave fired! Damaged: {hits.Length}, Alerted: {heard.Length}");
     }
 
     // update interaction prompt text on hud
